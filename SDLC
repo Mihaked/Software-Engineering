@@ -1,0 +1,57 @@
+🔹 What is SDLC?
+Software Development Life Cycle (SDLC) is a process used by software engineers to design, develop, test, and maintain software systems in a structured and organized way.
+
+It helps in:
+
+Improving software quality
+Reducing development time
+Managing project complexity
+Delivering software efficiently
+
+Phases of SDLC:
+
+Planning
+In this phase, the project goals are defined, and feasibility study is conducted to check if the project is possible within budget and time.
+
+Requirements Analysis
+Gathering and analyzing the user requirements and understanding what the customer needs from the software.
+
+Design
+Creating the system architecture and designing how the software will work.
+
+Implementation (Coding)
+Writing the actual code of the software based on the design documents.
+
+Testing
+Checking the software for errors and bugs to ensure it works correctly.
+
+Deployment
+Delivering the software to the customer and making it available for use.
+
+Maintenance
+Updating and fixing the software after deployment.
+
+
+Difference Between Software Engineering and Programmer
+
+Software Engineering:
+
+1.Focuses on the entire software system
+2.Involves planning, designing, testing
+3.Works in a team with structured process
+4.Uses engineering principles
+5.Responsible for system architecture
+6.Manages full project lifecycle
+
+programmer:
+
+1.Focuses mainly on writing code
+2.Involves coding tasks
+3.Can work individually
+4.Uses programming languages
+5.Responsible for implementing functions
+6.Works on specific parts of project
+
+
+
+
